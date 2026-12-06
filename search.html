@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Books | Ketaby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js" defer></script>
+</head>
+<body class="search-page">
+  <header class="nav">
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="signup.html">Login</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+
+    <a class="brand" href="index.html" aria-label="Ketaby">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Ketaby</span>
+    </a>
+
+     <div class="nav-actions">
+      <button class="icon-button" aria-label="Search">
+        <a href="search.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+        </a>
+      </button>
+
+      <button class="icon-button" aria-label="Shopping cart">
+        <a href="cart.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9.5" cy="19" r="1"/><circle cx="17.5" cy="19" r="1"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Search Container -->
+  <main class="search-wrapper">
+    <h1>Search the collection</h1>
+    <p class="subtitle">Find a book, author, or subject to start your next read</p>
+
+    <form id="search-form" class="search-bar">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="Search by title, author, or subject..."
+        autocomplete="off"
+      >
+      <button type="submit" class="btn">Search</button>
+    </form>
+
+    <!-- Filter Categories -->
+    <div class="filter-tags">
+      <button type="button" class="tag active" data-category="all">All</button>
+      <button type="button" class="tag" data-category="fiction">Fiction</button>
+      <button type="button" class="tag" data-category="biography">Biography</button>
+      <button type="button" class="tag" data-category="culture">Art &amp; Culture</button>
+    </div>
+
+    <!-- Results Counter & Output -->
+    <p id="results-count" class="results-count"></p>
+    <div id="results-container" class="results-list"></div>
+  </main>
+</body>
+</html>

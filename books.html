@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Egyptian Books | Ketaby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js" defer></script>
+</head>
+<body class="books-page">
+  <header class="nav">
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="signup.html">Login</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+
+    <a class="brand" href="index.html" aria-label="Ketaby">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Ketaby</span>
+    </a>
+
+    <div class="nav-actions">
+      <a class="icon-button" href="search.html" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </a>
+      <a class="icon-button" href="cart.html" aria-label="Shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9.5" cy="19" r="1"/><circle cx="17.5" cy="19" r="1"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section books-catalog">
+      <div class="catalog-heading">
+        <div>
+          <p class="eyebrow">Egyptian literature</p>
+          <h1>Stories from Egypt</h1>
+        </div>
+        <p>A handpicked collection of novels, memoirs, and poems by Egyptian writers.</p>
+      </div>
+
+      <div class="catalog-filters" aria-label="Filter books">
+        <button type="button" class="catalog-filter active" data-catalog-filter="all">All books</button>
+        <button type="button" class="catalog-filter" data-catalog-filter="fiction">Fiction</button>
+        <button type="button" class="catalog-filter" data-catalog-filter="classics">Classics</button>
+        <button type="button" class="catalog-filter" data-catalog-filter="memoir">Memoir</button>
+      </div>
+
+      <div class="book-grid catalog-grid">
+        <article class="book-card" data-category="classics"><div class="cover"><img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=700&q=85" alt="The Cairo Trilogy"><button class="cover-button" data-product-id="cairo-trilogy" aria-label="Add The Cairo Trilogy to cart">+</button></div><div class="book-info"><h3>The Cairo Trilogy</h3><p class="author">Naguib Mahfouz</p><div class="price-row"><span class="price">480 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="classics"><div class="cover"><img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=700&q=85" alt="The Thief and the Dogs"><button class="cover-button" data-product-id="thief-dogs" aria-label="Add The Thief and the Dogs to cart">+</button></div><div class="book-info"><h3>The Thief and the Dogs</h3><p class="author">Naguib Mahfouz</p><div class="price-row"><span class="price">190 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=85" alt="The Yacoubian Building"><button class="cover-button" data-product-id="yacoubian-building" aria-label="Add The Yacoubian Building to cart">+</button></div><div class="book-info"><h3>The Yacoubian Building</h3><p class="author">Alaa Al Aswany</p><div class="price-row"><span class="price">230 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=700&q=85" alt="Zaat"><button class="cover-button" data-product-id="zaat" aria-label="Add Zaat to cart">+</button></div><div class="book-info"><h3>Zaat</h3><p class="author">Sonallah Ibrahim</p><div class="price-row"><span class="price">210 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=85" alt="Adrift on the Nile"><button class="cover-button" data-product-id="adrift-nile" aria-label="Add Adrift on the Nile to cart">+</button></div><div class="book-info"><h3>Adrift on the Nile</h3><p class="author">Naguib Mahfouz</p><div class="price-row"><span class="price">180 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1526243741027-444d633d7365?auto=format&fit=crop&w=700&q=85" alt="Miramar"><button class="cover-button" data-product-id="miramar" aria-label="Add Miramar to cart">+</button></div><div class="book-info"><h3>Miramar</h3><p class="author">Naguib Mahfouz</p><div class="price-row"><span class="price">175 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1511108690759-009324a903c1?auto=format&fit=crop&w=700&q=85" alt="The Open Door"><button class="cover-button" data-product-id="open-door" aria-label="Add The Open Door to cart">+</button></div><div class="book-info"><h3>The Open Door</h3><p class="author">Latifa al-Zayyat</p><div class="price-row"><span class="price">200 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=700&q=85" alt="Utopia"><button class="cover-button" data-product-id="utopia" aria-label="Add Utopia to cart">+</button></div><div class="book-info"><h3>Utopia</h3><p class="author">Ahmed Khaled Towfik</p><div class="price-row"><span class="price">160 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="memoir"><div class="cover"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=85" alt="The Memoirs of a Woman Doctor"><button class="cover-button" data-product-id="woman-doctor" aria-label="Add The Memoirs of a Woman Doctor to cart">+</button></div><div class="book-info"><h3>Memoirs of a Woman Doctor</h3><p class="author">Nawal El Saadawi</p><div class="price-row"><span class="price">195 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="memoir"><div class="cover"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=85" alt="The Days"><button class="cover-button" data-product-id="the-days" aria-label="Add The Days to cart">+</button></div><div class="book-info"><h3>The Days</h3><p class="author">Taha Hussein</p><div class="price-row"><span class="price">185 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=85" alt="The Return of the Spirit"><button class="cover-button" data-product-id="return-spirit" aria-label="Add The Return of the Spirit to cart">+</button></div><div class="book-info"><h3>The Return of the Spirit</h3><p class="author">Tawfiq al-Hakim</p><div class="price-row"><span class="price">170 EGP</span></div></div></article>
+
+        <article class="book-card" data-category="fiction"><div class="cover"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=85" alt="A Tale of Two Cities: Cairo"><button class="cover-button" data-product-id="one-hour" aria-label="Add One Hour of Us to cart">+</button></div><div class="book-info"><h3>One Hour of Us</h3><p class="author">Yusuf Idris</p><div class="price-row"><span class="price">150 EGP</span></div></div></article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

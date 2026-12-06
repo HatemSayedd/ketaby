@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Your Order | Ketaby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js" defer></script>
+</head>
+<body class="tracking-page">
+  <header class="nav">
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="signup.html">Login</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+
+    <a class="brand" href="index.html" aria-label="Ketaby">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Ketaby</span>
+    </a>
+
+    <div class="nav-actions">
+      <a class="icon-button" href="search.html" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </a>
+      <a class="icon-button" href="cart.html" aria-label="Shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9.5" cy="19" r="1"/><circle cx="17.5" cy="19" r="1"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="tracking-wrapper">
+    <div class="tracking-heading">
+      <p class="eyebrow">Delivery updates</p>
+      <h1>Track your order</h1>
+      <p>Enter your order number to view its latest status.</p>
+    </div>
+
+    <form id="tracking-form" class="tracking-form">
+      <label for="tracking-input">Order number</label>
+      <div class="tracking-control">
+        <input type="text" id="tracking-input" placeholder="e.g. KT-2026-482190" autocomplete="off">
+        <button type="submit">Track order</button>
+      </div>
+    </form>
+
+    <section id="tracking-result" class="tracking-result" aria-live="polite"></section>
+  </main>
+</body>
+</html>

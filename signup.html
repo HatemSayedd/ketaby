@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Sign Up</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js" defer></script>
+</head>
+<body class="auth-page">
+  <header class="nav">
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="signup.html">Login</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+
+    <a class="brand" href="index.html" aria-label="Ketaby">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Ketaby</span>
+    </a>
+
+     <div class="nav-actions">
+      <button class="icon-button" aria-label="Search">
+        <a href="search.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+        </a>
+      </button>
+
+      <button class="icon-button" aria-label="Shopping cart">
+        <a href="cart.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6"/><circle cx="9.5" cy="19" r="1"/><circle cx="17.5" cy="19" r="1"/></svg>
+          <span class="cart-count">0</span>
+        </a>
+      </button>
+    </div>
+  </header>
+  <div class="container">
+    <!-- Login Form -->
+    <form id="login-form" class="form active">
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Please enter your details to sign in</p>
+
+      <div class="input-group">
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="input-group">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="••••••••" required>
+      </div>
+
+      <p id="login-message" class="message"></p>
+
+      <button type="submit" class="btn">Log In</button>
+
+      <p class="toggle-text">
+        Don't have an account? <a href="#" id="show-signup">Sign Up</a>
+      </p>
+    </form>
+
+    <!-- Sign Up Form -->
+    <form id="signup-form" class="form">
+      <h2>Create Account</h2>
+      <p class="subtitle">Sign up to get started</p>
+
+      <div class="input-group">
+        <label for="signup-name">Full Name</label>
+        <input type="text" id="signup-name" placeholder="John Doe" required>
+      </div>
+
+      <div class="input-group">
+        <label for="signup-email">Email</label>
+        <input type="email" id="signup-email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="input-group">
+        <label for="signup-password">Password</label>
+        <input type="password" id="signup-password" placeholder="At least 6 characters" required>
+      </div>
+
+      <div class="input-group">
+        <label for="signup-confirm">Confirm Password</label>
+        <input type="password" id="signup-confirm" placeholder="Repeat password" required>
+      </div>
+
+      <p id="signup-message" class="message"></p>
+
+      <button type="submit" class="btn">Sign Up</button>
+
+      <p class="toggle-text">
+        Already have an account? <a href="#" id="show-login">Log In</a>
+      </p>
+    </form>
+  </div>
+</body>
+</html>
